@@ -99,7 +99,7 @@ Berikut adalah antarmuka sistem SIMKOST yang telah dirancang untuk efisiensi man
 ---
 
 ## Spesifikasi Teknologi
-- **Backend Framework:** Laravel 11 (PHP 8.2+) - Performa tinggi dan keamanan terjamin.
+- **Backend Framework:** Laravel 12 (PHP 8.2+) - Performa tinggi dan keamanan terjamin.
 - **Database:** MySQL / MariaDB - Relational Database Management System yang stabil.
 - **Frontend UI:** Bootstrap 5 - Antarmuka modern, bersih, dan responsif (Mobile-Friendly).
 - **PDF Engine:** DomPDF - Pembuatan dokumen digital yang presisi.
